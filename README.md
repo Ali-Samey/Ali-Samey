@@ -1,16 +1,12 @@
-## Hi there 👋
+Hi there! I'm Ali. 👋
 
-<!--
-**Ali-Samey/Ali-Samey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Engineering student at Semnan University, Iran. My main focus is on C++ programming and understanding how software handles data efficiently.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What I'm working on:
+•	Developing CLI tools and mathematical engines in C++.
+•	Exploring Data Structures and Memory Management.
+•	Strengthening my foundation in English for international academic collaboration.
+Tech Stack:
+•	Primary: C++ (Advanced Programming Grade: 18.25/20)
+•	Learning: Python, HTML/CSS, Git.
+I believe in “Learning by Doing,” so you’ll find my academic projects and personal coding experiments here.
